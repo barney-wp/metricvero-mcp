@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "metricvero": {
+      "url": "https://metricvero.com/api/mcp"
+    }
+  }
+}
